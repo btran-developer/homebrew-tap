@@ -15,9 +15,8 @@ cask "puddle" do
   app "Puddle.app"
 
   # Puddle has a certificate of its own, and Apple hasn't checked it. macOS refuses to open such a download as long as it carries this mark.
-  # Homebrew keeps this kind of block for taps like this one until 11 December 2027.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Puddle.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Puddle.app"]
   end
 
   uninstall quit: "dev.btran.puddle"
