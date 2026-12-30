@@ -1,7 +1,7 @@
 # Written by scripts/ship.sh of Puddle. Don't change it by hand.
 cask "puddle" do
-  version "0.1.0"
-  sha256 "a2394a803588d197b73fb27ff7f57bec866aa8129b462634d4cc5bf8dffc0ff0"
+  version "0.1.1"
+  sha256 "283b5f50ebd4fad6cc6446005c58b6323440883a83541f697d3d0f2e8285c52c"
 
   url "https://github.com/btran-developer/puddle/releases/download/v#{version}/Puddle.dmg"
   name "Puddle"
