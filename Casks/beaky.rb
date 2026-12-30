@@ -1,7 +1,7 @@
 # Written by scripts/ship.sh of Beaky. Don't change it by hand.
 cask "beaky" do
-  version "2.6.1"
-  sha256 "27a2715b372cae6410e24164fa812ab7a65d796a397b9b314edfacfc5bc74a99"
+  version "2.7.0"
+  sha256 "f976c05238ed3d7f72fe1a6c1a1dfb6bd4a9943d3846cb9c85a3c737a0eb36c0"
 
   url "https://github.com/btran-developer/Beaky/releases/download/v#{version}/Beaky.dmg"
   name "Beaky"
