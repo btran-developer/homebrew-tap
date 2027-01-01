@@ -1,7 +1,7 @@
 # Written by scripts/ship.sh of FXer. Don't change it by hand.
 cask "fxer" do
-  version "0.13.0"
-  sha256 "2c30d9b20f1793bf3505fcacee1d5ffc082dc032e48ede40f384c071a8400869"
+  version "0.14.0"
+  sha256 "a8decb3f1dc32b3064715a5b31e9ed67dc70995a7ef3c2975433105e958bfe37"
 
   url "https://github.com/btran-developer/fxer/releases/download/v#{version}/FXer.dmg"
   name "FXer"
